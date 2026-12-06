@@ -1,2 +1,2 @@
-# TAHSIN-TELADAN
+# Tahsin-Teladan
 TAHSIN
